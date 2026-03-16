@@ -1,0 +1,151 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+.header-kiri{
+    display: flex;
+    justify-content: space-between;
+    width: 35%;
+}
+
+.header-kiri{
+    display: flex;
+    gap: 12px;
+}
+.header-tengah img{
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+}
+.header-kanan{
+    display: flex;
+    justify-content: right;
+    width: 35%;
+    padding-right: 64px;
+}
+.header-kanan button{
+    background-color: black;
+    color: white;
+    padding-inline: 20px;
+    padding-block: 10px;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+.main-kiri{
+    width: 50%;
+    padding-block: 128px;
+    padding-inline: 88px;
+}
+.main-kiri h1{
+    font-size: 64px;
+}
+
+.div-button-pesan{
+    background-color: black;
+    color: white;
+    padding-inline: 20px;
+    padding-block: 10px;
+}
+.div-button-pelajari{
+    background-color: transparent;
+    color: black;
+    padding-inline: 20px;
+    padding-block: 10px;
+}
+.main-kanan{
+    background-color: darkgrey;
+    width: 50%;
+    height: 90vh;
+}
+.main-kanan img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text-tengah{
+    text-align: center;
+}
+.mengapa{
+    margin-top: 64px;
+}
+.mengapa-h1{
+    font-size: 64px;
+    margin-top: -8px;
+    margin-bottom: -8px;
+}
+.div-img-mengapa{
+    background-color: grey;
+    width: 100%;
+    height: 50%;
+
+}
+.div-img-mengapa img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover; 
+}
+.div-kiri-mengapa{
+    width: 400px;
+    height: 500px;
+}
+.div-mengapa-fontsize{
+    font-size: 40px;
+}
+.div-mengapa{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 64px;
+}
+
+.menu-item{
+    background-color: black;
+    color: white;
+    padding-inline: 20px;
+    padding-block: 10px;
+}
+
+.list-mobil {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+    padding: 20px;
+}
+
+
+.card-mobil {
+    width: 280px; 
+    border: 1px solid #ddd; 
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); 
+    transition: 0.3s; 
+}
+
+.card-mobil:hover {
+    border-color: #000; 
+    transform: translateY(-5px); 
+}
+
+.card-mobil img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.book {
+    width: 100%;
+    background-color: #fbbc05; 
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
